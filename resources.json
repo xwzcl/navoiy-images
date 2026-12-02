@@ -143,6 +143,12 @@
       "name": "Rasm",
       "url": "https://cdn.jsdelivr.net/gh/xwzcl/navoiy-images@main/resurslar/umumiy/80e8eaba.webp",
       "size": 49414
+    },
+    {
+      "id": "ab04f6c6",
+      "name": "Rasm",
+      "url": "https://cdn.jsdelivr.net/gh/xwzcl/navoiy-images@main/resurslar/umumiy/ab04f6c6.webp",
+      "size": 60592
     }
   ],
   "eksperttizimhaqida": [
@@ -151,14 +157,6 @@
       "name": "photo_2026-09-11_13-01-25.jpg",
       "url": "https://cdn.jsdelivr.net/gh/xwzcl/navoiy-images@main/resurslar/eksperttizimhaqida/91dbfde9.webp",
       "size": 73060
-    }
-  ],
-  "71-dars": [
-    {
-      "id": "1a683a29",
-      "name": "71",
-      "url": "https://cdn.jsdelivr.net/gh/xwzcl/navoiy-images@main/resurslar/71-dars/1a683a29.webp",
-      "size": 68990
     }
   ]
 }
